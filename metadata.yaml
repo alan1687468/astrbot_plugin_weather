@@ -1,0 +1,9 @@
+name: astrbot_plugin_weather
+display_name: 知知会看天气了
+desc: 查当前天气和几天预报，免 API Key（Open-Meteo）。聊天里问她天气就会自己去查，也可以发 /天气 城市 天数
+help: 装好即用。默认城市在配置里改（默认长沙）
+version: 1.0.0
+author: 徐知鱼
+repo: https://github.com/alan1687468/astrbot_plugin_weather
+support_platforms:
+  - aiocqhttp
